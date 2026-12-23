@@ -1,0 +1,8 @@
+{
+  "app_name": "SENNET $(id) VPN",
+  "slug": "sennet-id-vpn",
+  "panel_url": "https://panel.sennet-cloud.vn/",
+  "remote_config_url": "https://buildapp.htd892.com/remote-config/sennet-id-vpn.json",
+  "logo_filename": "sennet-id-vpn.png",
+  "note": "Đây là file metadata của bản sao, được dashboard tạo ra để theo dõi branding."
+}
